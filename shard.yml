@@ -1,0 +1,10 @@
+name: ara3214
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Pottery Quote Builder — builds an honest pottery quote from materials, bench time and margin (ARA 3214, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3214:
+    main: src/main.cr
