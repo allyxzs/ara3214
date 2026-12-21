@@ -1,0 +1,33 @@
+{
+ "n": 3214,
+ "name": "Pottery Quote Builder",
+ "function": "builds an honest pottery quote from materials, bench time and margin",
+ "palette": "#e07a5f",
+ "layout": "bench",
+ "port": 32140,
+ "defaults": [
+  24.8,
+  1.17,
+  35.0,
+  30.0
+ ],
+ "result": [
+  85.48,
+  40.95,
+  65.75,
+  42.74
+ ],
+ "inputs": [
+  "Material cost",
+  "Bench hours",
+  "Hourly rate",
+  "Margin (%)"
+ ],
+ "outputs": [
+  "Quote total",
+  "Labour",
+  "Subtotal before margin",
+  "50% deposit"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M48 15 H72 L68 38 #e07a5f88 55 84 92 60 100 #e07a5f36 92 32 55 52 38 Z\" fill=\"#e07a5f\"/></svg>"
+}
